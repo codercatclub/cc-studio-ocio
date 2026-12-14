@@ -43,6 +43,7 @@ roles:
   substance_3d_painter_bitmap_export_floating: Raw
 
 file_rules:
+  - !<Rule> {name: ARRI LogC3, regex: ".*[Ll][Oo][Gg][Cc]3.*", colorspace: ARRI LogC3 (EI800)}
   - !<Rule> {name: Default, colorspace: ACES2065-1}
 
 shared_views:
